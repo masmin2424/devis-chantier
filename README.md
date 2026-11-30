@@ -19,7 +19,7 @@ Pour garder une copie ou transmettre ses réglages : **Réglages → Sauvegarde 
 
 Deuxième application : devis de **rénovation**. Tu crées un chantier, tu ajoutes les pièces avec leurs mesures, puis tu coches électricité, murs, sol, plafond, plomberie ou démolition. L'app calcule les surfaces, choisit les travaux et les prix (moyennes Belgique 2026, modifiables), la TVA (6 % / 21 % en Belgique, 10 % / 20 % en France) et crée le devis PDF.
 
-## Installer sur Android
+## Installer sur Android 
 
 1. Ouvre **https://masmin2424.github.io/devis-chantier/reno/** dans Chrome.
 2. Si c'est l'app de nettoyage qui s'affiche, recharge la page une fois.
