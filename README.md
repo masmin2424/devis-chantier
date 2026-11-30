@@ -27,3 +27,5 @@ Deuxième application : devis de **rénovation**. Tu crées un chantier, tu ajou
 
 Les deux applications sont indépendantes : chacune garde ses données sur le téléphone et marche hors connexion.
 
+Le code de Devis Réno est aussi dans le dépôt https://github.com/masmin2424/Renovation
+
