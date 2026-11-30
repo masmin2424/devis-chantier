@@ -26,3 +26,4 @@ Deuxième application : devis de **rénovation**. Tu crées un chantier, tu ajou
 3. Menu ⋮ → **Installer l'application**. L'icône « Devis Réno » apparaît à côté de « Devis Chantier ».
 
 Les deux applications sont indépendantes : chacune garde ses données sur le téléphone et marche hors connexion.
+
